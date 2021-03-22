@@ -1,3 +1,6 @@
+### How does it work?
+The minimap is using WebGL technology to render the 3D map on an HTML page.
+
 ### Will this minimap reduce my fps?
 Usually, no. But if there are a lot of labels on the map, it may use more CPU resources.
 
